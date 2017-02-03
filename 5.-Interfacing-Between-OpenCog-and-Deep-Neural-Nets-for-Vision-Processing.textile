@@ -1,4 +1,5 @@
-In order to facilitate communication between DeSTIN and OpenCog, 
+In order to facilitate communication between DeSTIN and OpenCog,
+ 
 1.ROS wrapper is created to publish its states from various layers
 https://github.com/elggem/ae-destin/wiki/ROS-Interface
 2.For each region of the image, create RegionNode associated with it in the atomspace
