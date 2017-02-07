@@ -1,1 +1,1 @@
-Welcome to the opencog wiki!
+Welcome to the DeSTIN-OpenCog wiki!
